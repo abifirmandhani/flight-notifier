@@ -1,0 +1,47 @@
+{
+  "BPN-SUB-14": {
+    "price": 1261565,
+    "airline": "Super Air Jet",
+    "currency": "IDR"
+  },
+  "BPN-SUB-30": {
+    "price": 1039375,
+    "airline": "Lion Air",
+    "currency": "IDR"
+  },
+  "BPN-SUB-7": {
+    "price": 1114136,
+    "airline": "Super Air Jet",
+    "currency": "IDR"
+  },
+  "CGK-DPS-14": {
+    "price": 1861420,
+    "airline": "Indonesia AirAsia",
+    "currency": "IDR"
+  },
+  "CGK-DPS-30": {
+    "price": 2600640,
+    "airline": "Lion",
+    "currency": "IDR"
+  },
+  "CGK-DPS-7": {
+    "price": 1791420,
+    "airline": "Indonesia AirAsia",
+    "currency": "IDR"
+  },
+  "CGK-KUL-14": {
+    "price": 1524800,
+    "airline": "Indonesia AirAsia",
+    "currency": "IDR"
+  },
+  "CGK-KUL-30": {
+    "price": 3295800,
+    "airline": "AirAsia",
+    "currency": "IDR"
+  },
+  "CGK-KUL-7": {
+    "price": 1524800,
+    "airline": "AirAsia",
+    "currency": "IDR"
+  }
+}
